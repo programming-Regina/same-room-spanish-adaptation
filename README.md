@@ -7,7 +7,7 @@ No es una versión oficial ni está mantenida por las personas creadoras de Same
 ## Instalar
 
 1. Instalá Tampermonkey en Chrome.
-2. Abrí [`same-room-es-ar.user.js`](same-room-es-ar.user.js) y elegí instalarlo.
+2. Abrí [el enlace de instalación](https://raw.githubusercontent.com/programming-Regina/same-room-spanish-adaptation/main/same-room-es-ar.user.js) y confirmá la instalación en Tampermonkey.
 3. Recargá una conversación de ChatGPT y abrí el panel del script.
 4. Revisá la transcripción antes de enviarla y detené el micrófono cuando termines.
 

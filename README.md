@@ -4,6 +4,9 @@
 
 Adaptación independiente en español argentino de [Same Room](https://github.com/theunassignedquestion/same-room), un userscript para conversar por voz dentro de un hilo de ChatGPT.
 
+<img width="780" height="482" alt="SAME ROOM - Argento" src="https://github.com/user-attachments/assets/c64c50aa-3444-4269-a03a-648b5d556af6" />
+
+
 No es una versión oficial ni está mantenida por las personas creadoras de Same Room.
 
 ### Instalar

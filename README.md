@@ -64,3 +64,7 @@ Test environment: Windows 10 Pro (build 19045), Chrome 158.0.8127.108, and Tampe
 Same Room v0.3.26 RC2 is available in [the original repository](https://github.com/theunassignedquestion/same-room) under the MIT License. This adaptation retains the original notice and license; changes in this adaptation are credited to `programming-Regina`.
 
 Same Room is an independent project and is not affiliated with or endorsed by OpenAI. Review ChatGPT's terms and Same Room's privacy information before installing userscripts that interact with the page.
+
+---
+
+[![LinkedIn: Regina Molares](docs/images/badge-linkedin.svg)](https://www.linkedin.com/in/regina-molares)
